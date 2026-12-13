@@ -12,7 +12,7 @@
 
 ---
 
-## Part 1: Live Saudi Market Signals & Verbatim Pain Points
+## الملخص التنفيذي | Executive Summary
 
 يكشف الرصد الحي للسوق السعودي اليوم (**الأحد 13 ديسمبر 2026**) عن 4 نقاط تحوّل عملية (*Why Now Inflection Points*) تصنع فرصاً فورية بهوامش تكبير **4.5x–4.8x** في المنتجات الملموسة و**~98%** في المنتجات الرقمية (غير مكررة بالكامل عن تقارير الأسبوع الماضي):
 
@@ -23,7 +23,7 @@
 
 ---
 
-## Part 2: Top 5 Validated Product Ideas for KSA (The Arbitrage & Opportunity Matrix)
+## الجزء الأول: إشارات السوق السعودي والطلب الحي المباشر | Part 1: Live Saudi Consumer & Youth Signals
 
 تم سحب وتوثيق كافة الإشارات التالية مباشرة بتاريخ **2026-12-13**:
 
@@ -98,11 +98,7 @@
 
 تم اختيار 5 منتجات **جديدة كلياً وغير مكررة عن التقارير السابقة (`2026-12-06` حتى `2026-12-12`)** استناداً إلى إشارات **2026-12-13**، وبشروط صارمة للربحية وسهولة الشحن في السعودية: **وزن خفيف (145 – 580 جم)، خالية تماماً من الزجاج القابل للكسر، فائدة بصرية مقنعة خلال أول 3 ثوانٍ على تيك توك/سناب، وهامش تكبير 4.5x – 4.8x بالريال السعودي**:
 
-### Core Deliverable
-1. **10 Editable Excel Templates** pre‑formatted in Arabic/English number formats:  
-   - Expense tracker, Revenue dashboard, Purchase/Sales log, Inventory audit, Cost‑per‑unit analysis, Employee payroll, Monthly cashflow forecast, Tax‑prep summary, Vendor payment schedule, Break‑even calculator.  
-2. **Salla‑Specific Number Formatting** (SAR symbols, ZATCA‑compatible invoice rows).  
-3. **One‑Page Setup Guide** (Arabic) showing how to import templates into Salla’s accounting module or Google Sheets.
+> *ملاحظة شفافية:* أسعار التجزئة المحلية أعلاه مرصودة من نتائج البحث في نون وأمازون السعودية اليوم، بينما تكلفة الاستيراد (1688/المصنع لـ 100 قطعة) هي تقديرات جملة قياسية مخصصة للمقارنة والاختبار المبدئي عبر عينة محلية أولاً.
 
 ```
 +-------------------------------------------------------------------------------------------------------------------------------+
